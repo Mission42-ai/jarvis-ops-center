@@ -3,6 +3,7 @@
 import { Bot } from "lucide-react";
 import { NavLinks } from "./nav-links";
 import { MobileNav } from "./mobile-nav";
+import { UserMenu } from "./user-menu";
 import { Separator } from "@/components/ui/separator";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -18,6 +19,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="flex-1 px-3 py-4">
           <NavLinks />
         </div>
+        <Separator />
+        <UserMenu />
       </aside>
 
       {/* Main content */}
@@ -28,7 +31,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Bot className="h-5 w-5 text-primary" />
             <span className="font-semibold text-sm">Jarvis Ops</span>
           </div>
-          <MobileNav />
+          <div className="flex items-center gap-1">
+            <UserMenu />
+            <MobileNav />
+          </div>
         </header>
 
         {/* Page content */}
