@@ -7,6 +7,7 @@ function decodeJwtPayload(token: string): Record<string, unknown> {
 }
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
+  debug: true,
   providers: [
     {
       id: "event-engine",
